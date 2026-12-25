@@ -1,0 +1,4 @@
+project_id = "code-academy"
+
+[functions.tutor]
+verify_jwt = false
